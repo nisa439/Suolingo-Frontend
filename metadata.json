@@ -1,0 +1,7 @@
+{
+  "name": "LinguistAI - Expert English Path",
+  "description": "A high-fidelity AI English learning application using CEFR levels and a 4-stage mastery progression system to build confidence and fluency.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
